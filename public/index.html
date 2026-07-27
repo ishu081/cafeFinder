@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cafe Finder</title>
+
+    <link rel="icon" href="favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  
+    <nav>
+
+        <div class="logo">
+
+            ☕ <span>Cafe Finder</span>
+
+        </div>
+
+        <button id="findBtn">
+            Find Nearby Cafes
+        </button>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <h1>
+            Find Your Perfect Cafe
+        </h1>
+
+        <p>
+            Discover beautiful cafes around your current location with just one click.
+        </p>
+
+    </section>
+
+
+    <section class="location-box">
+
+        <h2>
+            📍 Your Current Location
+        </h2>
+
+        <div class="location-grid">
+
+            <div class="location-item">
+                <h3>Country</h3>
+                <p id="country">-</p>
+            </div>
+
+            <div class="location-item">
+                <h3>State</h3>
+                <p id="state">-</p>
+            </div>
+
+            <div class="location-item">
+                <h3>City</h3>
+                <p id="city">-</p>
+            </div>
+
+            <div class="location-item">
+                <h3>Latitude</h3>
+                <p id="latitude">-</p>
+            </div>
+
+            <div class="location-item">
+                <h3>Longitude</h3>
+                <p id="longitude">-</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="heading">
+
+        <h2>
+            ☕ Nearby Cafes
+        </h2>
+
+        <p>
+            Best cafes found around your location.
+        </p>
+
+    </section>
+
+    <div id="loading" class="loading">
+
+        Searching nearby cafes...
+
+    </div>
+
+
+
+    <section id="cafes" class="cafe-container">
+
+    </section>
+
+
+   
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>s
